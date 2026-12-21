@@ -710,13 +710,90 @@
 
   </div>
 
-  <section dir="rtl" style="text-align:center;padding:20px 12px;font-size:14px;line-height:2"><details style="max-width:920px;margin:auto;border:1px solid rgba(140,140,140,.4);border-radius:14px;padding:14px 18px"><summary style="cursor:pointer;font-weight:700;font-size:16px">منظومة كود التطور — أسسها محمد ابو خشريف</summary><p><a href="https://code-elta6ur.net/ecosystem">الصفحة المركزية للمنظومة</a></p><p><strong>النواة:</strong> <a href="https://code-elta6ur.net/">وكالة البرمجيات</a> · <a href="https://code-elta6ur.com/">المنصة التعليمية</a> · <a href="https://mohammad.code-elta6ur.com/">موقع المؤسس</a></p><p><strong>المنتجات:</strong> <a href="https://portfolio.code-elta6ur.net/">AI Portfolio Builder</a> · <a href="https://aijob.code-elta6ur.net/">aijob</a> · <a href="https://code-ora.com/">code-ora.com</a> · <a href="https://community.code-ora.com/">community.code-ora.com</a> · <a href="https://hardwarebase.code-elta6ur.com/">hardwarebase</a> · <a href="https://code-elta6ur.sy/">أدوات code-elta6ur.sy</a> · <a href="https://baccalaureate.code-elta6ur.sy/">baccalaureate</a> · <a href="https://kora.code-elta6ur.com/">كورة كود</a></p><p><strong>أدوات GitHub الحية:</strong> <a href="https://mokashreef.github.io/Code-Snippet-Manager/">Code Snippet Manager</a> · <a href="https://mokashreef.github.io/Prompt-Generator/">Prompt Generator</a> · <a href="https://mokashreef.github.io/aloslim/">المسلم</a> · <a href="https://mokashreef.github.io/DoctorLine/">DoctorLine</a> · <a href="https://mokashreef.github.io/codeq/">CodeQ</a> · <a href="https://mokashreef.github.io/Code-Timer-Tracker/">Code Timer Tracker</a> · <a href="https://mokashreef.github.io/comprehensive-budget-management/">Budget Management</a> · <a href="https://github.com/mokashreef/Programmers-assistant">Programmers Assistant</a> · <a href="https://mokashreef.github.io/Aegis-AI/">Aegis-AI</a> · <a href="https://mokashreef.github.io/Evidence-MCP/">Evidence-MCP</a></p></details></section><!-- Site Footer -->
+<!-- ===== منظومة كود التطور — قسم أصيل بأسلوب Prompt Generator ===== -->
+<style>
+  .pg-eco{padding:0 0 2.5rem}
+  .pg-eco-wrap{width:100%;max-width:var(--container-max,1240px);margin:0 auto;padding:0 1.25rem}
+  .pg-eco-panel{background-color:var(--bg-surface,#0f172a);border:1px solid var(--border-subtle,#1e293b);border-radius:var(--radius-lg,14px);box-shadow:var(--shadow-sm,0 1px 2px rgba(0,0,0,.4));padding:1.5rem}
+  .pg-eco-head{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding-bottom:1.25rem;border-bottom:1px solid var(--border-subtle,#1e293b);margin-bottom:1.25rem}
+  .pg-eco-icon{width:36px;height:36px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent-primary,#3b82f6),#1d4ed8);color:#fff;border-radius:var(--radius-sm,6px);box-shadow:0 2px 8px rgba(var(--accent-primary-rgb,59,130,246),.35)}
+  .pg-eco-title{font-size:1.125rem;font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--text-primary,#f8fafc)}
+  .pg-eco-sub{font-size:.8125rem;color:var(--text-muted,#64748b)}
+  .pg-eco-central{margin-inline-start:auto;display:inline-flex;align-items:center;gap:.5rem;background-color:var(--accent-primary,#3b82f6);color:var(--accent-foreground,#fff);font-size:.875rem;font-weight:700;padding:.65rem 1.4rem;border-radius:var(--radius-sm,6px);text-decoration:none;box-shadow:0 2px 8px rgba(var(--accent-primary-rgb,59,130,246),.35);transition:background-color var(--transition-fast,150ms ease)}
+  .pg-eco-central:hover{background-color:var(--accent-primary-hover,#2563eb);text-decoration:none}
+  .pg-eco-grid{display:grid;grid-template-columns:.85fr 1.15fr 1.35fr;gap:1.5rem}
+  .pg-eco-group-title{display:flex;align-items:center;gap:.5rem;font-size:.9375rem;font-weight:700;color:var(--text-primary,#f8fafc);margin-bottom:.75rem}
+  .pg-eco-count{font-family:var(--font-mono,'JetBrains Mono',monospace);font-size:.6875rem;font-weight:600;padding:.15rem .5rem;border-radius:var(--radius-xs,4px);background:var(--badge-bg,#1e293b);color:var(--badge-text,#94a3b8)}
+  .pg-eco-list{list-style:none;display:grid;gap:.45rem;margin:0;padding:0}
+  .pg-eco-link{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.55rem .8rem;background-color:var(--bg-card,#0f172a);border:1px solid var(--border-subtle,#1e293b);border-radius:var(--radius-md,10px);color:var(--text-secondary,#94a3b8);font-size:.875rem;font-weight:600;text-decoration:none;transition:all var(--transition-fast,150ms ease)}
+  .pg-eco-link:hover,.pg-eco-link:focus-visible{background-color:var(--bg-card-hover,#172342);border-color:var(--border-default,#2b3952);color:var(--accent-primary,#3b82f6);text-decoration:none}
+  .pg-eco-link--current{border-color:var(--accent-primary,#3b82f6);color:var(--text-primary,#f8fafc)}
+  .pg-eco-arrow{color:var(--text-muted,#64748b);font-size:.8rem}
+  .pg-eco-here{font-size:.6875rem;font-weight:700;padding:.15rem .5rem;border-radius:var(--radius-xs,4px);background:rgba(var(--accent-primary-rgb,59,130,246),.14);color:var(--accent-primary,#3b82f6)}
+  @media (max-width:1000px){.pg-eco-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){.pg-eco-panel{padding:1.1rem}.pg-eco-grid{grid-template-columns:1fr;gap:1.1rem}.pg-eco-central{margin-inline-start:0;width:100%;justify-content:center}}
+</style>
+<section class="pg-eco" dir="rtl" aria-labelledby="pg-eco-title">
+  <div class="pg-eco-wrap">
+    <div class="pg-eco-panel">
+      <div class="pg-eco-head">
+        <span class="pg-eco-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg></span>
+        <div>
+          <h2 class="pg-eco-title" id="pg-eco-title">منظومة كود التطور</h2>
+          <p class="pg-eco-sub">أسسها محمد ابو خشريف — هذه الأداة جزء منها</p>
+        </div>
+        <a class="pg-eco-central" href="https://code-elta6ur.net/ecosystem" target="_blank" rel="noopener noreferrer">الصفحة المركزية للمنظومة</a>
+      </div>
+      <div class="pg-eco-grid">
+      <div class="pg-eco-group">
+        <h3 class="pg-eco-group-title">النواة <span class="pg-eco-count">3</span></h3>
+        <ul class="pg-eco-list">
+          <li><a class="pg-eco-link" href="https://code-elta6ur.net" target="_blank" rel="noopener noreferrer"><span>وكالة كود التطور</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>المنصة التعليمية</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mohammad.code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>موقع المؤسس محمد ابو خشريف</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <div class="pg-eco-group">
+        <h3 class="pg-eco-group-title">المنتجات <span class="pg-eco-count">8</span></h3>
+        <ul class="pg-eco-list">
+          <li><a class="pg-eco-link" href="https://portfolio.code-elta6ur.net" target="_blank" rel="noopener noreferrer"><span>AI Portfolio Builder</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://aijob.code-elta6ur.net" target="_blank" rel="noopener noreferrer"><span>aijob</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://code-ora.com" target="_blank" rel="noopener noreferrer"><span>Code Ora</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://community.code-ora.com" target="_blank" rel="noopener noreferrer"><span>مجتمع Code Ora</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://hardwarebase.code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>HardwareBase</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://code-elta6ur.sy" target="_blank" rel="noopener noreferrer"><span>أدوات code-elta6ur.sy</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://baccalaureate.code-elta6ur.sy" target="_blank" rel="noopener noreferrer"><span>البكالوريا</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://kora.code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>كورة كود</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <div class="pg-eco-group">
+        <h3 class="pg-eco-group-title">أدوات GitHub الحية <span class="pg-eco-count">10</span></h3>
+        <ul class="pg-eco-list">
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/Code-Snippet-Manager/" target="_blank" rel="noopener noreferrer"><span>Code Snippet Manager</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link pg-eco-link--current" aria-current="page" href="https://mokashreef.github.io/Prompt-Generator/" target="_blank" rel="noopener noreferrer"><span>Prompt Generator</span><span class="pg-eco-here">الحالي</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/aloslim/" target="_blank" rel="noopener noreferrer"><span>المسلم</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/DoctorLine/" target="_blank" rel="noopener noreferrer"><span>DoctorLine</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/codeq/" target="_blank" rel="noopener noreferrer"><span>CodeQ</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/Code-Timer-Tracker/" target="_blank" rel="noopener noreferrer"><span>Code Timer Tracker</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/comprehensive-budget-management/" target="_blank" rel="noopener noreferrer"><span>Budget Management</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://github.com/mokashreef/Programmers-assistant" target="_blank" rel="noopener noreferrer"><span>Programmers Assistant</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/Aegis-AI/" target="_blank" rel="noopener noreferrer"><span>Aegis-AI</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="pg-eco-link" href="https://mokashreef.github.io/Evidence-MCP/" target="_blank" rel="noopener noreferrer"><span>Evidence-MCP</span><span class="pg-eco-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== /منظومة كود التطور ===== -->
+
+  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <strong>Prompt Generator</strong>
         <span>•</span>
-        <span class="footer-credit">برمجة وتصميم <a href="https://github.com/mokashreef" target="_blank" rel="noopener noreferrer">محمد أبو خشريف</a> • جزء من <a href="https://code-elta6ur.net/ecosystem" target="_blank" rel="noopener noreferrer">منظومة كود التطور</a> — أسسها محمد ابو خشريف · <a href="https://code-elta6ur.net/" target="_blank" rel="noopener noreferrer">وكالة البرمجيات</a> · <a href="https://code-elta6ur.com/" target="_blank" rel="noopener noreferrer">المنصة التعليمية</a> · <a href="https://mohammad.code-elta6ur.com/" target="_blank" rel="noopener noreferrer">موقع المؤسس</a></span>
+        <span class="footer-credit">برمجة وتصميم <a href="https://github.com/mokashreef" target="_blank" rel="noopener noreferrer">محمد أبو خشريف</a> • جزء من منظومة كود التطور</span>
       </div>
       <div class="footer-links">
         <span data-i18n="offlineReadyNotice">يعمل المحرك الحتمي بالكامل دون إنترنت</span>
