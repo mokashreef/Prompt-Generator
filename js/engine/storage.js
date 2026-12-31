@@ -11,6 +11,25 @@ const STORAGE_KEYS = {
   CONFIG: "promptgen_last_config"
 };
 
+// Stored history/favorite entries are only usable when they carry an id
+// (lookups, deletes, favorite checks) and a string prompt (list rendering).
+// Anything else in localStorage is corruption (e.g. a [null] payload) and
+// must be dropped on read instead of crashing those consumers.
+function isValidStoredItem(item) {
+  if (!item || typeof item !== "object" || Array.isArray(item)) return false;
+  const hasId =
+    (typeof item.id === "string" && item.id.length > 0) ||
+    (typeof item.id === "number" && Number.isFinite(item.id));
+  return hasId && typeof item.prompt === "string";
+}
+
+function readStoredList(key) {
+  const raw = localStorage.getItem(key);
+  if (!raw) return [];
+  const parsed = JSON.parse(raw);
+  return Array.isArray(parsed) ? parsed.filter(isValidStoredItem) : [];
+}
+
 export const storage = {
   // --- Language ---
   getLanguage(defaultLang = "ar") {
@@ -58,10 +77,7 @@ export const storage = {
   // --- History ---
   getHistory() {
     try {
-      const raw = localStorage.getItem(STORAGE_KEYS.HISTORY);
-      if (!raw) return [];
-      const parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? parsed : [];
+      return readStoredList(STORAGE_KEYS.HISTORY);
     } catch (e) {
       console.warn("Unable to read history:", e);
       return [];
@@ -104,10 +120,7 @@ export const storage = {
   // --- Favorites ---
   getFavorites() {
     try {
-      const raw = localStorage.getItem(STORAGE_KEYS.FAVORITES);
-      if (!raw) return [];
-      const parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? parsed : [];
+      return readStoredList(STORAGE_KEYS.FAVORITES);
     } catch (e) {
       return [];
     }

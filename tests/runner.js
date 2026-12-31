@@ -21,7 +21,8 @@ const suites = [
   { name: "AI Pipeline & Generation Modes", file: "pipeline.test.js" },
   { name: "Quality Evaluator & Rubric", file: "evaluator.test.js" },
   { name: "Quality Benchmark (6 Domains)", file: "quality_suite.test.js" },
-  { name: "Legacy Baseline Regression", file: "engine.test.js" }
+  { name: "Legacy Baseline Regression", file: "engine.test.js" },
+  { name: "Storage Corruption Regression", file: "storage.test.js" }
 ];
 
 async function runSuite(suite) {
